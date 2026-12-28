@@ -113,6 +113,7 @@ the 70 C / 75 C design target at the full 300 W envelope, and at 200 W they do i
 | **A5000/A6000 blower shrouds as a drop-in** | **Disputed, leaning against.** The proposal rested on shared Ampere workstation PCB dimensions; the rebuttal cited different screw holes and no fan connector. Neither side posted a photo of an attempted fit. |
 | **A100 shrouds** | **Unresolved.** Asserted to fit ("Only difference is the text right?"), never photographed or measured on a 170HX. Note that shared-PCB reasoning has already failed once here, with the A5000/A6000 claim. |
 | **Boring out the stock two-slot shroud for an integral fan** | Works for a single card or spaced-out cards; fails for adjacent installs because two-slot cards leave no intake gap. Never built. |
+| **[R14](https://cmp.wiki/wiki/Printable_shrouds_and_ducts#R14_fit_and_installation)** (four adjacent 170HX cards, two ARCTIC S8038-10K fans) | One PETG build reported in December 2026. The shared duct fits four aligned cards on 40.64 mm centres and leaves all four power plugs accessible. Allow 142 mm beyond the cards to slide it on. Fit gauges and STEP files are available. No sustained-load temperature or noise measurements yet. |
 
 Practical gotchas reported repeatedly: several shrouds **block access to the card's EPS power
 plug**, so test-fit with the cable in place; third-party print quality is unreliable (one
